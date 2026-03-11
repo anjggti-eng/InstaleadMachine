@@ -1,6 +1,6 @@
 # 🚀 InstaLead Machine - Versão Definitiva (3.0.1)
 
-![InstaLead Machine](https://via.placeholder.com/1000x300/1e1e1e/ffffff?text=InstaLead+Machine+3.0+By+Antigravity)
+![InstaLead Machine](Ferramenta_de_Scrapper_instagram.png)
 
 **InstaLead Machine** é uma ferramenta profissional e robusta desenvolvida em Python para extração inteligente de leads do Instagram. Projetada para capturar e-mails e telefones de seguidores ou perfis seguidos por qualquer conta, utilizando técnicas avançadas para evitar bloqueios e garantir a segurança da conta.
 
