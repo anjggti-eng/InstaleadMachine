@@ -1,0 +1,13 @@
+instaloader
+selenium
+webdriver-manager
+pandas
+openpyxl
+requests
+beautifulsoup4
+customtkinter
+pillow
+fake-useragent
+apify-client
+flet
+browser-cookie3

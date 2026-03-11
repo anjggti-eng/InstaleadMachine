@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Resultados de Coleta
+leads_instagram.csv
+leads_instagram.xlsx
+*.docx
+
+# Sessões e Sensível (NÃO SUBIR COISAS PESSOAIS)
+session_*
+session_metadata.txt
+rate_limit_lock.txt
+captura_erro.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Outros
+__write_test.tmp
+app_locked_test.to_delete
